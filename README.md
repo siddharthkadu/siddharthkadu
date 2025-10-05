@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Siddharth 👋
+Data Engineer | ML/DL Enthusiast | RAG & LangGraph Explorer  
 
-<!--
-**siddharthkadu/siddharthkadu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠 Skills
+- Python, PySpark, SQL
+- Machine Learning: Logistic Regression, Isolation Forest, Autoencoders
+- Big Data: Hadoop, Spark, Airflow
+- Generative AI: LLMs, RAG, LangGraph
 
-Here are some ideas to get you started:
+## 📂 Projects
+- [Credit Card Fraud Detection](https://github.com/siddharthkadu/Advanced-CreditCard-Fraud-Detection-ML)
+- [Healthcare-Analysis-Chatbot](https://github.com/siddharthkadu/Healthcare-Analysis-Chatbot)
+- [Indian Constitution Chatbot](https://github.com/siddharthkadu/Indian-Constitution-Chatbot)
+- [ETL Pipeline](https://github.com/siddharthkadu/BigData-ETL-Pipeline-PySpark)
+- [Multi-UserChatAPP](https://github.com/siddharthkadu/Connectify)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
